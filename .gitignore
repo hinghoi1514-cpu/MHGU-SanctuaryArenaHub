@@ -1,0 +1,27 @@
+# Build artifacts
+build/
+*.o
+*.obj
+*.elf
+*.nro
+*.dll
+*.exe
+*.lib
+*.pdb
+*.exp
+*.gpk
+*.arc
+*.wav
+*.zip
+*.7z
+*.rar
+
+# Staging & local caches
+_release_assets/
+assets_raw/
+debug_frames/
+ref_frames/
+__pycache__/
+.vscode/
+.vs/
+*.log
